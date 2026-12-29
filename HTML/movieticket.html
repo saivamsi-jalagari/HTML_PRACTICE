@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+</head>
+<body>
+
+    <h1 align="center">Online Movie Ticket Booking</h1>
+
+    <form>
+
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter Your Name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter Your Email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="Enter Phone Number" maxlength="10" required>
+        <br><br>
+
+        <label>Movie Name:</label>
+        <select name="movie" required>
+            <option value="">Select Movie</option>
+            <option>Pushpa 2</option>
+            <option>Devara</option>
+            <option>Salaar</option>
+            <option>Kalki 2898 AD</option>
+            <option>RRR</option>
+        </select>
+        <br><br>
+
+        <label>Booking Date:</label>
+        <input type="date" name="date" required>
+        <br><br>
+
+        <label>Show Time:</label>
+        <select name="showtime" required>
+            <option value="">Select Show Time</option>
+            <option>10:00 AM</option>
+            <option>1:00 PM</option>
+            <option>4:00 PM</option>
+            <option>7:00 PM</option>
+            <option>10:00 PM</option>
+        </select>
+        <br><br>
+
+        <label>No.of Tickets:</label>
+        <select name="movie" required>
+            <option value="">1</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Book Tickets">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
